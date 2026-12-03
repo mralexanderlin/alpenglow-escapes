@@ -1,0 +1,14 @@
+{
+  "name": "alpenglow-escapes",
+  "private": true,
+  "description": "Alpenglow Family Escapes — interest list and pricing tools for a proposed Sun Peaks family getaway from Metro Vancouver.",
+  "scripts": {
+    "dev": "node server/dev-server.mjs",
+    "dev:fail": "FORCE_ERROR=1 node server/dev-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:pricing": "node internal/scripts/build-pricing.mjs",
+    "check:pricing": "node internal/scripts/build-pricing.mjs --check",
+    "build:workbook": "python3 internal/finance/build_workbook.py"
+  },
+  "engines": { "node": ">=18" }
+}
