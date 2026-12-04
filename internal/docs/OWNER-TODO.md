@@ -12,19 +12,13 @@ the interest list shows enough demand.
 ## Before launch (required)
 
 ### 1. Turn on GitHub Pages  ⏱ 2 min
-This project now lives in its own repository, `mralexanderlin/alpenglow-escapes`, which is
-**private**. GitHub Pages on a private repository needs a paid plan (GitHub Pro, about US$4/month).
-- **With GitHub Pro (recommended):** go to Settings → Pages → Source: *Deploy from a branch*, Branch:
-  `main`, folder `/ (root)`, then Save. The site appears at
-  https://mralexanderlin.github.io/alpenglow-escapes/ and the planning files stay private.
-- **Free option:** go to Settings → General → Danger Zone → *Change visibility* → Public, then turn on
-  Pages as above. The website still hides `internal/`, `server/` and `integrations/`, but anyone on
-  GitHub could read the costs, the margin target, the lead-scoring rules and this list.
+The repository is public. In Settings → Pages choose *Deploy from a branch*, Branch `main`,
+folder `/ (root)`, and Save. The site then appears at
+https://mralexanderlin.github.io/alpenglow-escapes/.
+Because the repository is public, anyone on GitHub can read `internal/` (costs, margin target,
+lead-scoring rules and this list). The website itself does not publish those folders.
 
-### 1b. Add a contact email  ⏱ 5 min
-The site no longer mentions Kingsmen. The privacy notice must name a contact, so set up a monitored
-address (for example a free Gmail such as `alpenglowescapes@…`) and put it in `config.js` →
-`organizer.contactEmail`. Until then, the page says "our contact email (being set up)".
+Contact email: `withkingsmen@gmail.com` (set in `config.js`; also the privacy contact).
 
 ### 1c. Take the old copy off withkingsmen.com
 The previous version is still live at `withkingsmen.com/sunpeaks/`. Branch

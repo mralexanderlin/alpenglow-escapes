@@ -29,7 +29,7 @@ window.SPX_CONFIG = {
   organizer: {
     name: "Alpenglow Family Escapes",
     website: "",
-    contactEmail: "",              // NEEDED: a monitored address (also the privacy contact),
+    contactEmail: "withkingsmen@gmail.com", // also the privacy contact
     location: "Vancouver, British Columbia",
   },
 
