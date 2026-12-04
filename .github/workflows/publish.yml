@@ -1,0 +1,25 @@
+# GitHub Pages serves the gh-pages branch. This keeps it identical to main,
+# so anything merged or pushed to main goes live automatically.
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run tests
+        run: npm test
+      - name: Check the public rate card matches the assumptions
+        run: npm run check:pricing
+      - name: Update gh-pages
+        run: git push --force origin HEAD:gh-pages
